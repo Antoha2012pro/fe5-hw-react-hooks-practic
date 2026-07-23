@@ -1,18 +1,10 @@
-const ContactListItem = ({
-  contact,
-  onDeleteContact,
-}) => {
+const ContactListItem = ({ contact, onDeleteContact }) => {
   return (
     <li className="flex items-center justify-between gap-4 rounded-md border p-2">
-      <div>
-        <span className="font-medium">
-          {contact.name}:
-        </span>{" "}
+      <div className="space-x-1">
+        <span className="font-medium">{contact.name}:</span>
 
-        <a
-          href={`tel:${contact.number}`}
-          className="hover:opacity-60"
-        >
+        <a href={`tel:${contact.number}`} className="hover:opacity-60">
           {contact.number}
         </a>
       </div>

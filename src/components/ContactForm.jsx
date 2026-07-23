@@ -10,14 +10,9 @@ const ContactForm = ({ onAddContact }) => {
     const normalizedName = name.trim();
     const normalizedNumber = number.trim();
 
-    if (!normalizedName || !normalizedNumber) {
-      return;
-    }
+    if (!normalizedName || !normalizedNumber) return;
 
-    const isAdded = onAddContact(
-      normalizedName,
-      normalizedNumber,
-    );
+    const isAdded = onAddContact(normalizedName, normalizedNumber);
 
     if (isAdded) {
       setName("");
@@ -30,15 +25,9 @@ const ContactForm = ({ onAddContact }) => {
       onSubmit={handleSubmit}
       className="flex max-w-md flex-col gap-3 rounded-lg border p-4"
     >
-      <label
-        htmlFor="contact-name"
-        className="font-medium"
-      >
-        Name
-      </label>
+      <label className="font-medium">Name</label>
 
       <input
-        id="contact-name"
         type="text"
         name="name"
         value={name}
@@ -49,15 +38,9 @@ const ContactForm = ({ onAddContact }) => {
         className="rounded-md border border-gray-500 px-2 py-1 outline-none"
       />
 
-      <label
-        htmlFor="contact-number"
-        className="font-medium"
-      >
-        Number
-      </label>
+      <label className="font-medium">Number</label>
 
       <input
-        id="contact-number"
         type="tel"
         name="number"
         value={number}

@@ -2,11 +2,7 @@ import ContactListItem from "./ContactListItem";
 
 const ContactList = ({ contacts, onDeleteContact }) => {
   if (contacts.length === 0) {
-    return (
-      <p className="text-gray-500">
-        Contacts not found
-      </p>
-    );
+    return <p className="text-gray-500">Contacts not found</p>;
   }
 
   return (

@@ -1,15 +1,9 @@
 const Filter = ({ value, onChange }) => {
   return (
     <div className="flex flex-col gap-1">
-      <label
-        htmlFor="contacts-filter"
-        className="font-medium"
-      >
-        Find contacts by name
-      </label>
+      <label className="font-medium">Find contacts by name</label>
 
       <input
-        id="contacts-filter"
         type="text"
         name="filter"
         placeholder="Enter contact name"
